@@ -1,0 +1,16 @@
+# Exclude .env file
+.env
+
+# Exclude WebDriver executable
+edgedriver_mac64_m1/
+chromedriver/
+exiftool_files/
+exiftool.exe
+msedgedriver.exe
+
+# Exclude virtual environment folders
+.venv/
+venv/
+
+# Exclude DS_Store files
+.DS_Store
